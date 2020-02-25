@@ -29,3 +29,7 @@ For more details see: Spot Limit Increase Walkthrough
 If you haven't used AWS a lot before and you've just created a new account you'll have to make sure you also sign into the AWS console and navigate to Services -> EC2 to complete initial registration and even then you may need to wait up to 24 hours before it will succeed.
 
 ## Documentation
+Help us Improve!
+This documentation was organized and built by the Cryptbreaker development team. It is growing organically as more and more users help us to identify area for improvement. Any suggestions, corrections, or additions from the community would be greatly appreciated. Please contact me by email with any drafted wiki pages or suggested modifications.
+
+@_geoff_p_: geoff[at] opensecurity.io
