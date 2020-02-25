@@ -27,3 +27,5 @@ For more details see: Spot Limit Increase Walkthrough
 ## Known Issues
 #### Installation finalization steps says 'Update Failed - You are not subscribed to this service
 If you haven't used AWS a lot before and you've just created a new account you'll have to make sure you also sign into the AWS console and navigate to Services -> EC2 to complete initial registration and even then you may need to wait up to 24 hours before it will succeed.
+
+## Documentation
