@@ -21,7 +21,10 @@ The case you're creating will consist of a series of 'Requests'. Each request sp
 6. Choose an instance type (p3.2xlarge, p3.8xlarge, or p3.16xlarge) based off what tier you plan to regularly use. Most people can get away with just using the p3.2xlarge tier. If you need faster cracking you can choose one of the larger classes though they will be more expensive.
 7. Choose a new limit value (anything more than 0 should be fine but the higher it is the more likely AWS denies it, I recommend choosing 1 or 2 to start)
 
-You've now configured a single request, to increase the limit for a single instance type in a single region. At a minimum I recommend use the 'Add another request' button (8) to add requests covering all four US regions with at least the p3.2xlarge instance type. This means that at a minimum your case will have 4 requests.
+You've now configured a single request, to increase the limit for a single instance type in a single region.
+
+ _**At a minimum I recommend use the 'Add another request' button (8) to add requests covering all four US regions with at least the p3.2xlarge instance type. This means that at a minimum your case will have 4 requests.**_
+
 ![](https://github.com/Sy14r/Cryptbreaker/blob/master/public/images/SpotLimitIncrease04b.jpg)
 
 9. Once you've added all your requests to the case you will need to provide a 'Case desription'. I recommend something along the following lines:
